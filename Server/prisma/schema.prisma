@@ -1,0 +1,49 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  username  String   @unique
+  email     String   @unique
+  password  String
+  role      String   @default("citizen")
+  createdAt DateTime @default(now())
+}
+
+model Complaint {
+  id           String   @id @default(uuid())
+  ticketId     String   @unique // We'll compute this or let it be supplied
+  name         String?
+  description  String
+  email        String
+  phoneNo      String?
+  aadharNumber String?
+  city         String
+  latitude     Float?
+  longitude    Float?
+  image        String?
+  severity     String   @default("Medium") // "Low", "Medium", "High", "Critical"
+  status       String   @default("Pending") // "Pending", "In Progress", "Resolved", "Rejected"
+  department              String    @default("General")
+  domain                  String?   // Level 1: Main Sector
+  category                String?   // Level 2: Problem Type
+  subCategory             String?   // Level 3: Fine-grained detail
+  classificationReasoning String?
+  aiResponse              String?   // Generative AI suggested response
+  aiConfidence            Float?
+  sla                     DateTime?
+  feedback                String?
+  date                    DateTime  @default(now())
+}
+
+model Counter {
+  id           Int      @id @default(1)
+  count        Int      @default(0)
+  lastModified DateTime @default(now())
+}

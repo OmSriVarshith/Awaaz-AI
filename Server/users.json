@@ -1,0 +1,42 @@
+[
+  {
+    "id": "f16296cf-c0f6-42ef-bb94-14aa73336af0",
+    "username": "testuser1",
+    "email": "test1@example.com",
+    "password": "$2b$10$IvHmya.JdEAZhzry0IrhaONQ6P9pzAKHN.7Xy3iuItKuynZOr/NpO",
+    "role": "citizen",
+    "createdAt": "2026-03-13T04:27:25.789Z"
+  },
+  {
+    "id": "c63465d7-a4a0-4192-b04b-e77d146221be",
+    "username": "testuser_extra",
+    "email": "extra@example.com",
+    "password": "$2b$10$/uPuPjxmDOp7hZD/rHjrhuCplFyQduhEpnq2Ggbhe4eUnflmj2TBO",
+    "role": "citizen",
+    "createdAt": "2026-03-13T04:39:28.541Z"
+  },
+  {
+    "id": "6d8f6993-4492-4fc4-a2ac-fa5ba3415045",
+    "username": "admin_super",
+    "email": "admin@awaaz.ai",
+    "password": "$2b$10$46.PhSghpyLmZV22MBSKauW0th58qmURBp3NSLofWaS42LFChH1B2",
+    "role": "admin",
+    "createdAt": "2026-03-13T04:53:08.589Z"
+  },
+  {
+    "id": "f7abff0b-1eef-4688-b4c5-6ed2eff66b66",
+    "username": "citizen_super",
+    "email": "citizen@awaaz.ai",
+    "password": "$2b$10$faT8ZYtdNIAq8GqDlR9.deGMOvmq.SmjyN3F4ygpTS1cVjFrXsZj6",
+    "role": "citizen",
+    "createdAt": "2026-03-13T04:53:08.654Z"
+  },
+  {
+    "id": "28e80a21-6974-4dbb-9a9f-20f474f48c81",
+    "username": "temp_user_xyz",
+    "email": "temp@awaaz.ai",
+    "password": "$2b$10$eeVBaxlWzgCxCc3.gPZO3O5mA7HQzKtdpXm4ZLxJmtcmyvOZekyLK",
+    "role": "citizen",
+    "createdAt": "2026-03-13T05:05:45.953Z"
+  }
+]

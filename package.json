@@ -1,0 +1,30 @@
+{
+  "name": "samadhan-awaazai",
+  "version": "1.0.0",
+  "description": "AI-Powered Grievance Redressal System",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd Client && npm install && cd Server && npm install",
+    "dev:server": "cd Server && npm run dev",
+    "dev:client": "cd Client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "seed": "cd Server && node seed.js"
+  },
+  "keywords": [
+    "ai",
+    "grievance",
+    "nextjs",
+    "mern",
+    "gemini"
+  ],
+  "author": "Kanak Raj Arora",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
